@@ -37,4 +37,4 @@ python main.py
 
 ## 👨‍💻 Autor
 
-Renan Rodrigues
+Renan da Silva Rodrigues
